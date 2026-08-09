@@ -12,3 +12,4 @@
 .cxx
 app/build
 /.kotlin/
+/.idea/
